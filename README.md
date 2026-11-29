@@ -111,17 +111,19 @@ I'm interested in understanding complex biological systems through computational
 
 <!-- Contribution Graph -->
 
+
 ## 🌱 My Coding Garden
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=soojung0120&bg_color=35313F&color=DCD5E8&line=A69BB9&point=E9B9B4&area=true&area_color=71667F&hide_border=true" width="95%"/>
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Contribution Garden"/>
 
 <br>
 
 <i>Small steps, meaningful discoveries.</i>
 
 </div>
+
 
 <br>
 
