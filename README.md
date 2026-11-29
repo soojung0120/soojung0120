@@ -12,6 +12,8 @@
 
 <!-- About Me -->
 
+<img align="right" src="./assets/profile.png" width="180" alt="My Character"/>
+
 ## 🌷 About Me
 
 Hello, I'm **Soojung Ha**, a Ph.D. student in Computer Engineering.
