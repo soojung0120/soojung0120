@@ -10,21 +10,27 @@
 
 </div>
 
+
 <!-- About Me -->
-
-
 ## 🌷 About Me
 
-Hello, I'm **Soojung Ha**, a Ph.D. student in Computer Engineering.
+<img align="right" src="./assets/profile.png" width="190" alt="Researcher Avatar"/>
 
-I'm interested in understanding complex biological systems through computational approaches, biological networks, and data-driven analysis.
+Hello, I'm **Soojung Ha!**
+
+I'm a Ph.D. student in Computer Engineering, exploring how biological systems change over time through computational modeling and network analysis.
 
 - 🎓 Ph.D. Student at Chungbuk National University
 - 🧬 Bioinformatics & Computational Biology
-- 💻 Exploring biological data through algorithms and networks
-- 🌱 Always learning, researching, and growing
+- 🔬 Time-Series Transcriptomics & Network Biology
+- 💻 Graph Algorithms & Network Optimization
+- 🌱 Researching, coding, and growing
+
+<br clear="both"/>
 
 <br>
+
+
 
 <!-- Research Interests -->
 
