@@ -1,4 +1,4 @@
-
+ 
 <!-- Header -->
 <div align="center">
 
@@ -113,26 +113,18 @@ I'm interested in understanding complex biological systems through computational
 
 
 ## 🌱 My Coding Garden
-
 <div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Garden"/>
-
+<sub>✦ MY RESEARCH JOURNEY · LAST 365 DAYS ✦</sub>
+<br><br>
+<img src="./profile-3d-contrib/profile-purple-animate.svg" width="100%" alt="3D Contribution Garden"/>
 <br>
-
 <i>Small steps, meaningful discoveries.</i>
-
 </div>
 
-
 <br>
-
 <!-- Contact -->
-
 ## 💌 Connect with Me
-
 <div align="center">
-
 <a href="https://github.com/soojung0120">
 <img src="https://img.shields.io/badge/GitHub-71667F?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
