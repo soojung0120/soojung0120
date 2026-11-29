@@ -12,7 +12,7 @@
 
 <!-- About Me -->
 
-<img align="right" src="./assets/profile.png" width="180" alt="My Character"/>
+<img align="right" src="./assets/profile.png" width="120" alt="My Character"/>
 
 ## 🌷 About Me
 
