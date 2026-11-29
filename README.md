@@ -3,6 +3,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:35313F,50:71667F,100:A69BB9&height=220&section=header&text=Soojung's%20Research%20Lab&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Exploring%20Biology%20Through%20Data%20and%20Algorithms&descSize=15&descAlignY=58" width="100%"/>
+<img align="right" src="./assets/profile.png" width="120" alt="My Character"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=A69BB9&center=true&vCenter=true&width=600&lines=Ph.D.+Student+in+Computer+Engineering;Bioinformatics+%26+Computational+Biology;Researching%2C+Coding%2C+and+Learning" />
 
@@ -18,7 +19,6 @@
 Hello, I'm **Soojung Ha**, a Ph.D. student in Computer Engineering.
 
 I'm interested in understanding complex biological systems through computational approaches, biological networks, and data-driven analysis.
-<img align="right" src="./assets/profile.png" width="120" alt="My Character"/>
 
 - 🎓 Ph.D. Student at Chungbuk National University
 - 🧬 Bioinformatics & Computational Biology
