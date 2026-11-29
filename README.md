@@ -14,7 +14,7 @@
 <!-- About Me -->
 ## 🌷 About Me
 
-<img align="right" src="./assets/profile1.png" width="190" alt="Researcher Avatar"/>
+<img align="right" src="./assets/profile.png" width="190" alt="Researcher Avatar"/>
 
 Hello, I'm **Soojung Ha!**
 
